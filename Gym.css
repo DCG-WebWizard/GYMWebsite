@@ -1,0 +1,371 @@
+ * {
+   margin: 0%;
+   padding: 0%;
+   text-decoration: none;
+ }
+
+ body {
+   background-color: rgb(17, 19, 27);
+   font-family: 'Roboto', sans-serif;
+   color: white;
+ }
+
+ nav {
+   position: fixed;
+   width: 100%;
+   display: flex;
+   justify-content: space-between;
+   background-color: rgb(18, 20, 29);
+   padding: 5px;
+   height:70px;
+   cursor: pointer;
+   box-shadow: 0px 2px 6px 2px rgb(31, 30, 30);
+   color: white;
+
+
+ }
+
+ nav ul li a {
+   margin-inline: 15px;
+   text-decoration: none;
+   color: white;
+   font-size: 14px;
+   letter-spacing: 1px;
+ }
+
+ ul li {
+   list-style: none;
+ }
+
+ nav ul {
+   margin-right: 63px;
+   margin-top: 20px;
+ }
+
+ .logo {
+   font-size: 22px;
+   margin-left: 33px;
+   letter-spacing: 1px;
+   margin-top: 10px;
+   color: rgb(98, 245, 98);
+ }
+
+ .logo span {
+   color: rgb(238, 237, 237);
+ }
+
+ ul li button {
+   width: 100px;
+   height: 33px;
+   background-color: rgb(98, 245, 98);
+   border: none;
+   border-radius: 4px;
+   color: rgb(0, 0, 0);
+   font-size: 17px;
+   font-weight: 100%;
+   text-decoration: none;
+   transition: 0.3s;
+ }
+
+ ul li button:hover {
+   border: 1px solid #000;
+   background-color: #fff;
+   color: rgb(0, 0, 0);
+   cursor: pointer;
+ }
+
+ ul li a:hover {
+   color: rgb(98, 245, 98);
+   transition: 0.4s ease;
+   text-decoration: none;
+
+ }
+.log{
+  width: max-content;
+}
+ /* main */
+
+ .home {
+   display: flex;
+   justify-content: center;
+ }
+
+ .home img {
+   width: 59%;
+   margin-top: 130px;
+   margin-left: -174px;
+ }
+
+ .homeText {
+   margin-top: 250px;
+   margin-left: 44px;
+ }
+
+ .homeText h1 {
+   font-size: 75px;
+   color: rgb(98, 245, 98);
+ }
+
+ .homeText h3 {
+   margin-top: 22px;
+   letter-spacing: 1px;
+   font-size: 22px;
+ }
+
+ .homeText p {
+   margin-top: 22px;
+   width: 600px;
+   text-align: justify;
+   color: silver;
+ }
+
+ .homeText button {
+   margin-top: 22px;
+   font-size: 20px;
+   letter-spacing: 2px;
+   width: 160px;
+   border-radius: 4px;
+   height: 40px;
+   background-color: rgb(98, 245, 98);
+   color: rgb(0, 0, 0);
+   border: none;
+   transition: 0.5s ease;
+ }
+
+ .homeText button:hover {
+   border: 1px solid rgb(0, 0, 0);
+   background-color: #fff;
+   color: rgb(0, 0, 0);
+ }
+ 
+
+ .head {
+   text-align: center;
+   letter-spacing: 1px;
+   padding: 85px;
+ }
+ .head h1{
+   border-bottom: 1px solid rgb(98, 245, 98);
+  padding-bottom: 10px;
+ }
+
+ .head span {
+   color: rgb(98, 245, 98);
+ }
+
+ .ourProgram {
+   display: flex;
+   justify-content: center;
+   padding-bottom: 50px;
+ }
+
+ .ourProgram .crd {
+   margin-inline: 22px;
+   text-align: center;
+   transition: 0.4s ease-in-out;
+ }
+ .ourProgram .crd:hover {
+   margin-top: 20px;
+}
+
+ .ourProgram .crd img {
+border-radius: 5px;
+}
+
+ /* plan */
+ .ourPlan {
+   display: flex;
+   justify-content: center;
+ }
+
+ .ourPlan .card {
+   width: 300px;
+   height: 400px;
+   padding: 4px;
+   background-color: rgb(36, 35, 35);
+   text-align: center;
+   margin-inline: 22px;
+ }
+
+ .card i {
+   font-size: 22px;
+   margin-top: 22px;
+   color: orange;
+ }
+
+ .card h3 {
+   margin-top: 22px;
+   color: rgb(58, 249, 58);
+
+ }
+
+ .card h1 {
+   margin-top: 22px;
+   color: rgb(24, 255, 24);
+ }
+
+ .card p {
+   margin-top: 12px;
+   color: silver;
+ }
+
+ .card button {
+   margin-top: 44px;
+   width: 130px;
+   height: 38px;
+   background-color: orange;
+   border: none;
+   color: white;
+   font-size: 18px;
+ }
+
+ .card button:hover {
+   border: 2px solid white;
+   background-color: transparent;
+   color: rgb(35, 252, 35);
+   cursor: pointer;
+ }
+
+ .card:hover {
+   transition: 0.7s ease;
+   width: 310px;
+   height: 440px;
+   background-color: rgb(16, 15, 15);
+   font-size: 19px;
+   cursor: pointer;
+
+ }
+
+ /* blog */
+ .ourBlog {
+   display: flex;
+   justify-content: center;
+ }
+
+ .ourBlog .blogCard {
+   width: 300px;
+   height: 400px;
+   margin-inline: 22px;
+   background-color: rgb(36, 35, 35);
+
+ }
+
+ .blogCard img {
+   width: 100%;
+ }
+
+ .blogCard p {
+   margin-top: 22px;
+ }
+
+ .blogText a {
+   text-decoration: none;
+   width: 86px;
+   padding: 11px;
+   background-color: rgb(98, 245, 98);
+   color: #000;
+   position: absolute;
+   margin-top: 22px;
+   margin-left: 5px;
+   cursor: pointer;
+   transition: 0.3s;
+  border-radius: 3px;
+ }
+ .blogText a:hover {
+  background: #fff;
+  color: #000;
+}
+
+ .blogText {
+   margin-top: 11px;
+   margin-left: 6px;
+ }
+
+
+ /* cantact */
+ .contactPage {
+   display: flex;
+   justify-content: center;
+ } 
+
+ .contactText {
+   margin-left: 33px;
+   color: rgb(98, 245, 98);
+   margin-top: 134px;
+   font-size: 32px;
+ }
+
+ .contactPage img {
+   width: 60%;
+   margin-left: -33px;
+   border-bottom: 1px solid rgb(98, 245, 98);
+   border-radius: 10  px;
+ }
+
+ .contactUs {
+   text-align: center;
+   margin-top: 22px;
+ }
+
+ .contactUs input {
+   width: 350px;
+   padding: 8px;
+   height: 33px;
+   border-radius: 2px;
+   border: none;
+   outline: none;
+   font-size: 22px;
+   margin-top: 18px;
+ }
+
+ .contactUs button {
+   width: 365px;
+   height: 45px;
+   color: white;
+   border: none;
+   font-size: 25px;
+   background-color: rgb(41, 249, 41);
+   border-radius: 2px;
+   margin-top: 22px;
+   transition: 0.3s ease;
+ }
+
+ /*.contactUs a{
+    text-decoration: none;
+    color: white;
+  }
+  .contactUs a:hover{
+    color: rgb(27, 246, 27);
+    width: 365px;
+    
+  }*/
+
+ .contactUs button:hover {
+   text-decoration: none;
+   border: 2px solid white;
+   background-color: transparent;
+   color: rgb(27, 246, 27);
+ }
+
+ .footer {
+   display: flex;
+   justify-content: center;
+   margin-top: 53px;
+   padding: 22px;
+   cursor: pointer;
+   box-shadow: 0px 2px 6px 4px rgb(36, 36, 36);
+ }
+
+ .footer .footerText {
+   margin-inline: 73px;
+   margin-top: 33px;
+ }
+
+ .footerText p {
+   margin-top: 11px;
+   color: silver;
+ }
+
+ .footerText span {
+   color: greenyellow;
+ }
